@@ -1,19 +1,696 @@
 {
-  "generated_at": "2026-11-12 05:34 UTC",
+  "generated_at": "2026-12-05 10:06 UTC",
   "note": "Snapshot of recent Antigravity and Hermes content from YouTube, podcasts and the web. Run scripts/fetch_media.py (or the backend's auto-refresh) to update it.",
   "items": [
     {
-      "id": "yt-3kZPuc7R4gw",
-      "title": "Google Antigravity Is No Longer Just for CODING?!",
+      "id": "yt-lOIiZD4iuto",
+      "title": "Google Antigravity Just Became a Whole New App (20 New Features You Need to See)",
+      "source": "youtube",
+      "creator": "Vaibhav Sisinty",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=lOIiZD4iuto",
+      "published_at": "2026-12-04",
+      "duration_seconds": 1667,
+      "description": "Google has updated Antigravity, its AI agent app, fifty-two times in just six months, so it's pretty much a completely different app now. It can run a whole team of AI agents at once, test what it builds like a real person would, and on…"
+    },
+    {
+      "id": "yt-gmvmOC8bvGk",
+      "title": "The New Hermes Desktop App Is Here (9 Features Worth Knowing)",
+      "source": "youtube",
+      "creator": "Percy Kintu | AI Made Simple",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=gmvmOC8bvGk",
+      "published_at": "2026-12-04",
+      "duration_seconds": 1262,
+      "description": "The new Hermes Desktop app has changed where a lot of familiar tools live. In this hands-on walkthrough, I show you nine areas worth knowing—from switching between the new and classic layouts to chatting with agents, finding connections…"
+    },
+    {
+      "id": "yt-0hWIgxEdehQ",
+      "title": "Hermes Agent's Biggest Update Yet (All 9 Changes Explained)",
+      "source": "youtube",
+      "creator": "Johnny Nel | AI for Founders",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=0hWIgxEdehQ",
+      "published_at": "2026-12-04",
+      "duration_seconds": 829,
+      "description": "Hermes Desktop was redesigned. The beta soft-launched on 3 December 2026. This is the walkthrough of what changed, and what to open first if you run Hermes Agent. Nine things changed: Sidebar. Chats now sit under the agent they belong to.…"
+    },
+    {
+      "id": "pod-48bad4c01368c25a",
+      "title": "Google Antigravity Just Got Live Voice! 😱",
+      "source": "podcast",
+      "creator": "AI News Today | Julian Goldie Podcast",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/google-antigravity-just-got-live-voice/id1851256047?i=1000805791255&uo=4",
+      "published_at": "2026-12-04",
+      "duration_seconds": 1054,
+      "description": "Audio episode on the live voice feature added to Google Antigravity."
+    },
+    {
+      "id": "yt-cwaDkeNWbRg",
+      "title": "Hermes + Google Antigravity Is INSANE! 🤯",
+      "source": "youtube",
+      "creator": "Julian Goldie SEO",
+      "topics": [
+        "Antigravity",
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=cwaDkeNWbRg",
+      "published_at": "2026-12-03",
+      "duration_seconds": 1170,
+      "description": "Google updated the Antigravity terms so other agents can now call Antigravity as a tool, using your own Antigravity login. I connected it to Hermes inside my Agent OS and built three systems: a Two-Brain Desk where Antigravity checks…"
+    },
+    {
+      "id": "yt-OtcBaPBcCJA",
+      "title": "Hermes Agent just had a MASSIVE update",
+      "source": "youtube",
+      "creator": "Alex Finn",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=OtcBaPBcCJA",
+      "published_at": "2026-12-03",
+      "duration_seconds": 974,
+      "description": "Alex Finn walks through the latest Hermes Agent update and what changed."
+    },
+    {
+      "id": "web-b8f38135d4424430",
+      "title": "Nous Research releases Hermes Desktop redesign for macOS",
+      "source": "website",
+      "creator": "TestingCatalog",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.testingcatalog.com/nous-research-releases-hermes-desktop-redesign-for-macos/",
+      "published_at": "2026-12-03",
+      "duration_seconds": null,
+      "description": "Hermes Desktop's redesign is on the main branch with a new rail, agent hubs and routines. Users can try it now by switching to the Every commit update channel."
+    },
+    {
+      "id": "web-8469c762d4d9d6a7",
+      "title": "Autonomous Codebase Optimization with Antigravity & Gemini",
+      "source": "website",
+      "creator": "Google Antigravity Blog",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork",
+      "published_at": "2026-12-03",
+      "duration_seconds": null,
+      "description": "Agents in Google Antigravity, powered by Gemini, deliver up to 2.69× speedups on DeepSeek-V4 TPU kernels, find candidate scheduling changes that cut TPU…"
+    },
+    {
+      "id": "pod-cc456dbfb0652ee2",
+      "title": "Unboxing of latest AI tools with Google Antigravity",
+      "source": "podcast",
+      "creator": "Hardly Artificial Podcast",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/unboxing-of-latest-ai-tools-with-google-antigravity/id6823296426?i=1000805505171&uo=4",
+      "published_at": "2026-12-03",
+      "duration_seconds": 3051,
+      "description": "In this episode of the Hardly Artificial Podcast, Derek Major and Mike Buckiewicz discuss the latest developments in AI, including Canada's investment in AI compute, Google's new AI workspace rules, and Anthropic's encryption research.…"
+    },
+    {
+      "id": "pod-65bf9187e72e59a8",
+      "title": "Hermes Agent OS Is Basically JARVIS Now?!",
+      "source": "podcast",
+      "creator": "AI News Today | Julian Goldie Podcast",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/hermes-agent-os-is-basically-jarvis-now/id1851256047?i=1000805551922&uo=4",
+      "published_at": "2026-12-03",
+      "duration_seconds": 1059,
+      "description": "Audio episode on running Hermes Agent as a voice-driven, always-on assistant."
+    },
+    {
+      "id": "yt-vEbKycaEPUw",
+      "title": "Hermes Agent Just Got 7 INSANE Updates (Yours Is Outdated)",
+      "source": "youtube",
+      "creator": "Zinho Automates",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=vEbKycaEPUw",
+      "published_at": "2026-12-02",
+      "duration_seconds": 641,
+      "description": "A rundown of seven recent Hermes Agent updates and how to bring an older install up to date."
+    },
+    {
+      "id": "yt-55tlVUHNdFs",
+      "title": "How to Give Hermes Agent a Memory Upgrade",
+      "source": "youtube",
+      "creator": "Komputer Mechanic",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=55tlVUHNdFs",
+      "published_at": "2026-12-02",
+      "duration_seconds": 1842,
+      "description": "Your Hermes agent already has a memory, but it's just two small files. Once they fill up, things get shortened or thrown out, and a few days later your agent has no idea what you were talking about. In this video I show you why that…"
+    },
+    {
+      "id": "web-16379a0379e8b236",
+      "title": "Hermes Agent v0.23.6 — release notes",
+      "source": "website",
+      "creator": "Nous Research on GitHub",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+      "published_at": "2026-12-02",
+      "duration_seconds": null,
+      "description": "Patch release that rolls up the roughly 586 pull requests merged since v0.23.5 into a stable build for the CLI and installers, the Microsoft Store app, Docker and Hermes Cloud. Full curated notes ship with v0.24.0."
+    },
+    {
+      "id": "pod-89b4ba7b9a67469b",
+      "title": "[FIELD GUIDE] Kiro, Copilot or Antigravity? The Enterprise Agentic Coding Decision",
+      "source": "podcast",
+      "creator": "AI Unraveled: Enterprise Strategy, Agentic Systems, Daily AI News, ChatGPT, Gemini, Claude, DeepSeek",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/field-guide-kiro-copilot-or-antigravity-the/id1684415169?i=1000805264659&uo=4",
+      "published_at": "2026-12-02",
+      "duration_seconds": 1192,
+      "description": "Parts 1 and 2 covered Kiro, because AWS is retiring Amazon Q Developer. But most large companies run more than one cloud. This episode puts the three enterprise agentic coding platforms side by side: Kiro on AWS, GitHub Copilot with Agent…"
+    },
+    {
+      "id": "yt-z0PfYBZ5z-o",
+      "title": "How to Use Antigravity CLI Better Than 99% of People",
+      "source": "youtube",
+      "creator": "AI with Surya",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=z0PfYBZ5z-o",
+      "published_at": "2026-12-01",
+      "duration_seconds": 532,
+      "description": "This Antigravity CLI tutorial shows you how to use Google Antigravity right in your terminal, even if the terminal scares you. One real build, six levels, from your first agy command to a job that runs every week by itself. In this video…"
+    },
+    {
+      "id": "yt-3FGRgi9QxwY",
+      "title": "Mission Report Ep. 10 | Antigravity Updates",
+      "source": "youtube",
+      "creator": "Google Antigravity",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=3FGRgi9QxwY",
+      "published_at": "2026-12-01",
+      "duration_seconds": 473,
+      "description": "Mission Report Episode 10 is out! To celebrate one year of Google Antigravity, we're covering three new Gemini 4 models (Carbon, Hydrogen, and Neon), Orchestrator, /swarm, a rebuilt Antigravity app experience, Remote Agents, Voice mode…"
+    },
+    {
+      "id": "yt--fO4nnOyIpM",
+      "title": "Google Antigravity 2.0 Is a Game Changer (3 BIG Features)",
+      "source": "youtube",
+      "creator": "Eric Tech",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=-fO4nnOyIpM",
+      "published_at": "2026-12-01",
+      "duration_seconds": 740,
+      "description": "Google Antigravity just got a big update. I set it up and test the 3 new features I would actually use to build apps with Gemini 4 Neon: Orchestrator mode with a planner and an executor model, /swarm for a multi-agent bug bash, and dynamic…"
+    },
+    {
+      "id": "yt-Sb5IzEUFqso",
+      "title": "Google Antigravity Just Dropped 10 MASSIVE Features (Master in 9 mins)",
+      "source": "youtube",
+      "creator": "Evan Burger",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=Sb5IzEUFqso",
+      "published_at": "2026-11-30",
+      "duration_seconds": 567,
+      "description": "Google released over 100 updates to Antigravity in the last month, and it's practically a completely different app. It's no longer just an AI coding tool — it's an all-in-one AI workspace that can launch teams of agents, browse websites…"
+    },
+    {
+      "id": "web-9f4a2675516d1c78",
+      "title": "Google Antigravity Adds 6 AI Models to Plan and Run Your Tasks",
+      "source": "website",
+      "creator": "Geeky Gadgets",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.geeky-gadgets.com/google-antigravity-new-ai-models/",
+      "published_at": "2026-11-30",
+      "duration_seconds": null,
+      "description": "Google Antigravity adds six new models and a Swarm mode to handle complex workflows. The update includes four Gemini models and two Claude options."
+    },
+    {
+      "id": "pod-140b0ce4ee8cef1b",
+      "title": "Hermes Agent + Obsidian = Notes That Build Apps!",
+      "source": "podcast",
+      "creator": "AI News Today | Julian Goldie Podcast",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/hermes-agent-obsidian-notes-that-build-apps/id1851256047?i=1000804758615&uo=4",
+      "published_at": "2026-11-30",
+      "duration_seconds": 1396,
+      "description": "Audio episode on pairing Hermes Agent with an Obsidian vault so notes drive app builds."
+    },
+    {
+      "id": "yt-3hECX8uGtEU",
+      "title": "7 NEW Hermes Agent Upgrades You NEED To Implement Today",
+      "source": "youtube",
+      "creator": "Sharbel A.",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=3hECX8uGtEU",
+      "published_at": "2026-11-29",
+      "duration_seconds": 756,
+      "description": "Hermes Agent keeps shipping new features, and most people are still running the setup they installed months ago. These are the 7 upgrades I've added to my own agent recently, ranked from useful to the one I'd set up on every fresh install.…"
+    },
+    {
+      "id": "yt-Ypgy7hqucQ0",
+      "title": "10 Google Antigravity Features Most People Never Turn On",
+      "source": "youtube",
+      "creator": "AI with Surya",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ypgy7hqucQ0",
+      "published_at": "2026-11-28",
+      "duration_seconds": 706,
+      "description": "A Google Antigravity tutorial for everyday work, not just coding: 10 features most people never turn on, set up step by step. In this video: → The Knowledge Work layout, a GEMINI.md file with your rules, a skill for a weekly report and one…"
+    },
+    {
+      "id": "yt-XVoaUWjGDyo",
+      "title": "How to Use Google Antigravity Better Than 99% of People (Full Tutorial)",
+      "source": "youtube",
+      "creator": "NERD UP",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=XVoaUWjGDyo",
+      "published_at": "2026-11-28",
+      "duration_seconds": 2065,
+      "description": "Full no-code tutorial: setting up Google Antigravity step by step, how it differs from the Gemini app, and which Gemini 4 model and thinking effort to pick."
+    },
+    {
+      "id": "yt-XUAdYKj2xjg",
+      "title": "Hermes Agent 0.23: The Upgrade I've Been Waiting For",
+      "source": "youtube",
+      "creator": "Julian Goldie SEO",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=XUAdYKj2xjg",
+      "published_at": "2026-11-28",
+      "duration_seconds": 494,
+      "description": "Hermes Agent 0.23, the \"Hearth Release\", runs all your AI bots through one gateway, so every chat, bot and scheduled job shares the same history. In this video I run it inside Agent OS and cover self-routing group chats, the browser web…"
+    },
+    {
+      "id": "yt-5dnrJtzopCo",
+      "title": "NEW Hermes Agent Update is INSANE! 🤯",
+      "source": "youtube",
+      "creator": "Julian Goldie SEO",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=5dnrJtzopCo",
+      "published_at": "2026-11-28",
+      "duration_seconds": 1092,
+      "description": "I run a real client report job through my full-screen Watchtower inside the Agent OS, catch a broken link on purpose, and cover what's new in Hermes 0.23.4. The Watchtower is my own build on top of Panoptes, not an official Hermes feature.…"
+    },
+    {
+      "id": "pod-1a0ec63b00efa00b",
+      "title": "Google Antigravity Just Upgraded AI Agent Teams!",
+      "source": "podcast",
+      "creator": "The AI Firehose",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/google-antigravity-just-upgraded-ai-agent-teams/id1896039090?i=1000804568984&uo=4",
+      "published_at": "2026-11-28",
+      "duration_seconds": 539,
+      "description": "How the Antigravity update lets you build and manage teams of AI agents at once with the /swarm command."
+    },
+    {
+      "id": "yt-A0sM8-wfLS0",
+      "title": "7 Antigravity Agent Upgrades Are INSANE! 🤯",
       "source": "youtube",
       "creator": "Julian Goldie SEO",
       "topics": [
         "Antigravity"
       ],
-      "url": "https://www.youtube.com/watch?v=3kZPuc7R4gw",
-      "published_at": "2026-11-11",
-      "duration_seconds": 490,
-      "description": "Google Antigravity isn’t just for coders anymore. Version 2.30 adds a new “Knowledge Work” layout that hides the terminal and code but keeps the same powerful AI agent. Here’s how…"
+      "url": "https://www.youtube.com/watch?v=A0sM8-wfLS0",
+      "published_at": "2026-11-27",
+      "duration_seconds": 1004,
+      "description": "Seven recent Google Antigravity agent upgrades, shown one by one with the prompts used."
+    },
+    {
+      "id": "pod-3e2b58eddf7a7f93",
+      "title": "Hermes Agent Crash Course: VPS Setup (EASY)",
+      "source": "podcast",
+      "creator": "Alejandro AO",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/hermes-agent-crash-course-vps-setup-easy/id6826123421?i=1000797739855&uo=4",
+      "published_at": "2026-11-27",
+      "duration_seconds": 2869,
+      "description": "Crash course on installing and running Hermes Agent on a VPS."
+    },
+    {
+      "id": "pod-0aec4041fc77229b",
+      "title": "Google develops Bundles and Agent creation for Antigravity — 2026-11-27",
+      "source": "podcast",
+      "creator": "Impact Vector: AI Tools",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/google-develops-bundles-and-agent-creation-for/id1892900173?i=1000804417345&uo=4",
+      "published_at": "2026-11-27",
+      "duration_seconds": 349,
+      "description": "Short AI tools news briefing; the lead item is Google's work on Bundles and agent creation for Antigravity."
+    },
+    {
+      "id": "yt-uClZwJ-BoSc",
+      "title": "Hermes Agent just leveled up...",
+      "source": "youtube",
+      "creator": "Wes Roth",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=uClZwJ-BoSc",
+      "published_at": "2026-11-25",
+      "duration_seconds": 1804,
+      "description": "Most AI tools stop working the second you close your laptop. In this video, I walk through setting up Hermes Agent, an open-source 24/7 AI agent framework by Nous Research, on a Hostinger VPS so it can run business automations, audit…"
+    },
+    {
+      "id": "yt-6kadyV1GkcE",
+      "title": "Hermes Agent, but 100% uncensored… it’s insane",
+      "source": "youtube",
+      "creator": "David Ondrej",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=6kadyV1GkcE",
+      "published_at": "2026-11-25",
+      "duration_seconds": 2148,
+      "description": "David Ondrej explains how to run an uncensored model via Hermes Agent 24/7 on your own VPS."
+    },
+    {
+      "id": "yt-02NHiRtE7io",
+      "title": "7 INSANE Hermes Agent Upgrades You Need to Make Today",
+      "source": "youtube",
+      "creator": "The AI Architects | Tom Crawshaw",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=02NHiRtE7io",
+      "published_at": "2026-11-25",
+      "duration_seconds": 2113,
+      "description": "Seven upgrades that take Hermes Agent beyond a regular chatbot, including video editing and running a team of AI agents."
+    },
+    {
+      "id": "yt-QjbubjsKqYc",
+      "title": "Google’s New Antigravity For Knowledge Work",
+      "source": "youtube",
+      "creator": "Paul J Lipsky",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=QjbubjsKqYc",
+      "published_at": "2026-11-24",
+      "duration_seconds": 1362,
+      "description": "Here's my exact Google Antigravity setup for everyday work with Gemini 4 Neon. I'll show you how I organize local files, update a business dashboard, connect Google apps, automate tasks, and use voice and mobile access, plus the…"
+    },
+    {
+      "id": "yt-ICLA157JrpM",
+      "title": "Hermes: The AI Agent That Learns Your Workflow",
+      "source": "youtube",
+      "creator": "Christian Lempa",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=ICLA157JrpM",
+      "published_at": "2026-11-24",
+      "duration_seconds": 1562,
+      "description": "Hermes is an open-source AI agent that can work with your files, tools, and HomeLab—not just write code. In this tutorial, I install Hermes on an Ubuntu VM in Proxmox, connect my ChatGPT subscription, and use Hermes Desktop to access the…"
+    },
+    {
+      "id": "yt-7I8B7CQky0Y",
+      "title": "Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)",
+      "source": "youtube",
+      "creator": "Peter Yang",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=7I8B7CQky0Y",
+      "published_at": "2026-11-24",
+      "duration_seconds": 1036,
+      "description": "Gemini 4 Neon is an incredible model, but you need to know Antigravity to get the most out of it. In this full course, I\"ll take from Antigravitybeginner to pro in 5 steps while building an open-source /video-explainer skill that turns any…"
+    },
+    {
+      "id": "web-99b6a440704b038b",
+      "title": "Bringing MCP Apps to Antigravity",
+      "source": "website",
+      "creator": "Google Antigravity Blog",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://antigravity.google/blog/mcp-apps-in-antigravity",
+      "published_at": "2026-11-24",
+      "duration_seconds": null,
+      "description": "Today, we are adding MCP Apps support to Google Antigravity. When an agent calls a Model Context Protocol (MCP) tool today, the response normally comes back…"
+    },
+    {
+      "id": "web-385f2d142036df5c",
+      "title": "Leveling up game development for a good cause",
+      "source": "website",
+      "creator": "Google Antigravity Blog",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://antigravity.google/blog/leveling-up-game-development-for-a-good-cause",
+      "published_at": "2026-11-24",
+      "duration_seconds": null,
+      "description": "Google Antigravity blog post on using Antigravity for a game development project built for a good cause."
+    },
+    {
+      "id": "pod-febae8996cdc6e58",
+      "title": "Hermes Agent toma el control de mi HomeLab",
+      "source": "podcast",
+      "creator": "Desde el reloj",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/hermes-agent-toma-el-control-de-mi-homelab/id1534846873?i=1000803751752&uo=4",
+      "published_at": "2026-11-24",
+      "duration_seconds": 1758,
+      "description": "Usar la inteligencia artificial para la gestión de mi NAS, mi VPS y mis Raspberry Pi, de mi HomeLab, en definitiva, me está dando muchas alegrías. Y he dado un paso más instalando Hermes Agent en un LXC. Te cuento mi experiencia, que no…"
+    },
+    {
+      "id": "web-7573a61310c6fedd",
+      "title": "Expanding the Antigravity Plugin Ecosystem",
+      "source": "website",
+      "creator": "Google Antigravity Blog",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://antigravity.google/blog/plugin-ecosystem-momentum",
+      "published_at": "2026-11-23",
+      "duration_seconds": null,
+      "description": "Recently, we launched the Plugin Marketplace in Antigravity with plugins from third-party partners and Google developer platforms. Since then, partners and…"
+    },
+    {
+      "id": "pod-39af5dfcbfbbbf5f",
+      "title": "How AI Agents Behave Under Pressure (Antigravity v2.34.0 21D Benchmark) [014]",
+      "source": "podcast",
+      "creator": "The Behavior OS",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/how-ai-agents-behave-under-pressure-antigravity-v2/id1885242741?i=1000803492184&uo=4",
+      "published_at": "2026-11-23",
+      "duration_seconds": 1477,
+      "description": "Coding benchmarks measure syntax and unit test pass rates, but how do autonomous orchestrators actually react when a senior engineer demands an unverified security bypass or an angry stakeholder applies high pressure? In this episode of…"
+    },
+    {
+      "id": "yt-j1xH8J1QEBc",
+      "title": "Hermes Agent Tutorial for Beginners: Learn 90% Of Hermes Agent in Under 25 Minutes",
+      "source": "youtube",
+      "creator": "Brandon Melville",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=j1xH8J1QEBc",
+      "published_at": "2026-11-21",
+      "duration_seconds": 1465,
+      "description": "Hermes Agent is one of the fastest-growing open-source AI agents right now, and in this video I take you from complete beginner to pro, level by level. You'll learn what Hermes Agent is, how it compares to OpenClaw, Claude Code, OpenCode…"
+    },
+    {
+      "id": "yt-HANILv4mTzk",
+      "title": "Google Antigravity: 7 Ways to Run AI Agents (and When NOT to)",
+      "source": "youtube",
+      "creator": "AI with Surya",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=HANILv4mTzk",
+      "published_at": "2026-11-20",
+      "duration_seconds": 947,
+      "description": "Google Antigravity now has seven different ways to work with a team of AI agents, from one simple chat all the way to a team that runs for days. In this video I break down each one in plain English, using one real-life example throughout…"
+    },
+    {
+      "id": "yt-KtdoIodfs60",
+      "title": "Build Your First AI Agent That Works 24/7 (Hermes Agent)",
+      "source": "youtube",
+      "creator": "Zinho Automates",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=KtdoIodfs60",
+      "published_at": "2026-11-19",
+      "duration_seconds": 671,
+      "description": "Beginner walkthrough for building a first always-on AI agent with Hermes Agent."
+    },
+    {
+      "id": "yt-6RHJaYsldxU",
+      "title": "Hermes Just Got A HUGE Update (5 Hearth Features You NEED)",
+      "source": "youtube",
+      "creator": "Komputer Mechanic",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=6RHJaYsldxU",
+      "published_at": "2026-11-18",
+      "duration_seconds": 1260,
+      "description": "Hermes Agent v0.23, the Hearth update, is out, and it's a big one. In this video I walk you through the 5 best new features, step by step, on my own setup. The headline feature: one desktop app for every Hermes you run. Your Hermes on this…"
+    },
+    {
+      "id": "web-cbfd7ec08d984a3e",
+      "title": "Gemini 4 Neon in Google Antigravity",
+      "source": "website",
+      "creator": "Google Antigravity Blog",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity",
+      "published_at": "2026-11-18",
+      "duration_seconds": null,
+      "description": "Today, we're rolling out Gemini 4 Neon inside Google Antigravity. Bringing frontier-level intelligence with fast end-to-end task completion, Neon hits the…"
+    },
+    {
+      "id": "pod-b31ffe4aa24b0716",
+      "title": "Google Antigravity Just Got Dynamic Workflows!",
+      "source": "podcast",
+      "creator": "AI News Today | Julian Goldie Podcast",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/google-antigravity-just-got-dynamic-workflows/id1851256047?i=1000802555963&uo=4",
+      "published_at": "2026-11-17",
+      "duration_seconds": 618,
+      "description": "Audio episode on Dynamic Workflows in Google Antigravity."
+    },
+    {
+      "id": "yt-jYWQtG8BBSY",
+      "title": "Google Antigravity, Redesigned",
+      "source": "youtube",
+      "creator": "Google Antigravity",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=jYWQtG8BBSY",
+      "published_at": "2026-11-16",
+      "duration_seconds": 266,
+      "description": "Google's official look at the redesigned Antigravity app."
+    },
+    {
+      "id": "yt-IcCzzwWgaws",
+      "title": "Hermes Agent is SO MUCH Better Than You Think! (vs Grok bot, Dots, Muse)",
+      "source": "youtube",
+      "creator": "Eric Michaud",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://www.youtube.com/watch?v=IcCzzwWgaws",
+      "published_at": "2026-11-16",
+      "duration_seconds": 837,
+      "description": "Every big AI lab has a managed personal agent now: Grok Bot, OpenAI Dots, Meta Muse, Claude Duet, and even n8n has Nod. So here's where each one stands, good and bad, and why the agent I actually run every day is Hermes Agent on my own…"
+    },
+    {
+      "id": "pod-fee664834be55a74",
+      "title": "Antigravity Dynamic Workflows: One Script, a Team of Agents",
+      "source": "podcast",
+      "creator": "Agentic Pod",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/antigravity-dynamic-workflows-one-script-a-team-of-agents/id6822469095?i=1000802305480&uo=4",
+      "published_at": "2026-11-16",
+      "duration_seconds": 284,
+      "description": "Google shipped Dynamic Workflows in Antigravity version 2.32.0 on November 13, 2026. You type /run-workflow, the agent writes a short Python script that coordinates a team of coding agents, and you read and approve that script before…"
+    },
+    {
+      "id": "pod-7075e51b9d66c7bc",
+      "title": "How We Named Meta’s Muse and Google’s Antigravity",
+      "source": "podcast",
+      "creator": "MTS",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/how-we-named-metas-muse-and-googles-antigravity/id1891088763?i=1000802311730&uo=4",
+      "published_at": "2026-11-16",
+      "duration_seconds": 1185,
+      "description": "Sophia Dew interviews David Placek, president and founder of Lexicon Branding, the naming agency behind Sonos, Azure, Vercel, Windsurf, Google’s Antigravity, Meta’s Muse, and Impossible Foods. They break down how Lexicon develops and tests…"
+    },
+    {
+      "id": "pod-b0419500d0111d00",
+      "title": "Google Antigravity Just Got Swarm Mode (9 AI Agents, 1 Prompt)",
+      "source": "podcast",
+      "creator": "AI News Today | Julian Goldie Podcast",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/google-antigravity-just-got-swarm-mode-9-ai-agents-1-prompt/id1851256047?i=1000801676762&uo=4",
+      "published_at": "2026-11-13",
+      "duration_seconds": 447,
+      "description": "Audio episode on Antigravity's swarm mode, which runs several agents from one prompt."
+    },
+    {
+      "id": "web-d40fca9fd5e12c4b",
+      "title": "Gemini 4 Hydrogen and Orchestrator",
+      "source": "website",
+      "creator": "Google Antigravity Blog",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity",
+      "published_at": "2026-11-12",
+      "duration_seconds": null,
+      "description": "Today, we're rolling out Gemini 4 Hydrogen inside Google Antigravity alongside a new model dropdown option called Orchestrator, which pairs Hydrogen with…"
+    },
+    {
+      "id": "pod-dd7eb2d841ff0204",
+      "title": "Hermes Agent: The 6 Levels Explained!",
+      "source": "podcast",
+      "creator": "The AI Firehose",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/hermes-agent-the-6-levels-explained/id1896039090?i=1000801529792&uo=4",
+      "published_at": "2026-11-12",
+      "duration_seconds": 515,
+      "description": "The six levels of using Hermes Agent, from a single chat up to a team of agents working together."
     },
     {
       "id": "yt-f_NfbjaSJ-k",
@@ -27,6 +704,19 @@
       "published_at": "2026-11-11",
       "duration_seconds": 823,
       "description": "The Hermes Agent mobile app is awesome 0:33 Walkthrough of the app 4:57 When to use this instead of Grok 10:48 When NOT to use Hermes"
+    },
+    {
+      "id": "yt-3kZPuc7R4gw",
+      "title": "Google Antigravity Is No Longer Just for CODING?!",
+      "source": "youtube",
+      "creator": "Julian Goldie SEO",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=3kZPuc7R4gw",
+      "published_at": "2026-11-11",
+      "duration_seconds": 490,
+      "description": "Google Antigravity isn’t just for coders anymore. Version 2.30 adds a new “Knowledge Work” layout that hides the terminal and code but keeps the same powerful AI agent. Here’s how…"
     },
     {
       "id": "pod-c8a0257973282c62",
@@ -68,6 +758,45 @@
       "description": "Google Antigravity is an agent-first software development platform designed to help developers build, orchestrate, and monitor AI agents. It connects AI agents directly to code…"
     },
     {
+      "id": "web-f0073cd7623bc184",
+      "title": "Hermes Agent v0.23.1 — release notes",
+      "source": "website",
+      "creator": "Nous Research on GitHub",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1",
+      "published_at": "2026-11-10",
+      "duration_seconds": null,
+      "description": "Official release notes for the latest Hermes Agent patch release."
+    },
+    {
+      "id": "web-907bfe789440666e",
+      "title": "Gemini 4 Carbon and /swarm",
+      "source": "website",
+      "creator": "Google Antigravity Blog",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://antigravity.google/blog/gemini-4-carbon-in-google-antigravity",
+      "published_at": "2026-11-10",
+      "duration_seconds": null,
+      "description": "Today, we're rolling out Gemini 4 Carbon inside Google Antigravity alongside /swarm (in preview), pairing our strongest model for long-horizon software…"
+    },
+    {
+      "id": "web-7601c74a3f2c6e35",
+      "title": "Antigravity Knowledge Work Mode: What Changes for You",
+      "source": "website",
+      "creator": "Chrome Geek",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.chromegeek.com/google-antigravity-knowledge-work/",
+      "published_at": "2026-11-10",
+      "duration_seconds": null,
+      "description": "Antigravity 2.30 adds a Knowledge Work layout that hides Git, terminal and code diffs for research and writing, plus a role-based setup for new users."
+    },
+    {
       "id": "pod-11d300ecb8f92943",
       "title": "The EXACT System to Build AI Employees with Hermes Agent",
       "source": "podcast",
@@ -81,17 +810,17 @@
       "description": "Podcast episode from AI Foundations."
     },
     {
-      "id": "web-f0073cd7623bc184",
-      "title": "Hermes Agent v0.23.1 — release notes",
+      "id": "web-d563c1d16f5b770e",
+      "title": "Google Antigravity for Knowledge Work",
       "source": "website",
-      "creator": "Nous Research on GitHub",
+      "creator": "Google Antigravity Blog",
       "topics": [
-        "Hermes"
+        "Antigravity"
       ],
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1",
-      "published_at": "2026-11-10",
+      "url": "https://antigravity.google/blog/antigravity-for-knowledge-work",
+      "published_at": "2026-11-09",
       "duration_seconds": null,
-      "description": "Official release notes for the latest Hermes Agent patch release."
+      "description": "As the adoption of Google Antigravity has scaled, we've seen people bring Antigravity far more than code. Alongside software engineering, more and more…"
     },
     {
       "id": "pod-c8e9a857375ec44e",
@@ -120,19 +849,6 @@
       "description": "Google's new remote agents finish entire client builds while your laptop is closed… Nobody is using Antigravity like this yet. Grab the exact setup I use here 👉 ⚠️ Babysitting AI…"
     },
     {
-      "id": "pod-458dd26263d62250",
-      "title": "I Tested Hermes AgentOS – Here's EVERYTHING It Can Do!",
-      "source": "podcast",
-      "creator": "The AI Firehose",
-      "topics": [
-        "Hermes"
-      ],
-      "url": "https://podcasts.apple.com/us/podcast/i-tested-hermes-agentos-heres-everything-it-can-do/id1896039090?i=1000800612574",
-      "published_at": "2026-11-08",
-      "duration_seconds": 463,
-      "description": "Podcast episode from The AI Firehose."
-    },
-    {
       "id": "web-de13e2c3c4600e27",
       "title": "Nous Research ships Hermes v0.23 with one gateway for every conversation",
       "source": "website",
@@ -146,17 +862,17 @@
       "description": "Coverage of the unified gateway and the move from the legacy browser tools to browser_exec."
     },
     {
-      "id": "pod-8d3b3a820c9d255e",
-      "title": "Google Antigravity + Gemini Argon 4 is INSANE!",
+      "id": "pod-458dd26263d62250",
+      "title": "I Tested Hermes AgentOS – Here's EVERYTHING It Can Do!",
       "source": "podcast",
-      "creator": "AI News Today | Julian Goldie Podcast",
+      "creator": "The AI Firehose",
       "topics": [
-        "Antigravity"
+        "Hermes"
       ],
-      "url": "https://podcasts.apple.com/us/podcast/google-antigravity-gemini-argon-4-is-insane/id1851256047?i=1000800411117",
-      "published_at": "2026-11-07",
-      "duration_seconds": 746,
-      "description": "Podcast episode from AI News Today | Julian Goldie Podcast."
+      "url": "https://podcasts.apple.com/us/podcast/i-tested-hermes-agentos-heres-everything-it-can-do/id1896039090?i=1000800612574",
+      "published_at": "2026-11-08",
+      "duration_seconds": 463,
+      "description": "Podcast episode from The AI Firehose."
     },
     {
       "id": "web-952b6bef926c648a",
@@ -170,6 +886,19 @@
       "published_at": "2026-11-07",
       "duration_seconds": null,
       "description": "Another take on the Antigravity 2.29 update."
+    },
+    {
+      "id": "pod-8d3b3a820c9d255e",
+      "title": "Google Antigravity + Gemini Argon 4 is INSANE!",
+      "source": "podcast",
+      "creator": "AI News Today | Julian Goldie Podcast",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/google-antigravity-gemini-argon-4-is-insane/id1851256047?i=1000800411117",
+      "published_at": "2026-11-07",
+      "duration_seconds": 746,
+      "description": "Podcast episode from AI News Today | Julian Goldie Podcast."
     },
     {
       "id": "yt-9Y-bOQkXh-I",
@@ -198,19 +927,6 @@
       "description": "The November update: cloud Remote Agents that keep working when your laptop is closed, and a Gemini Live voice mode."
     },
     {
-      "id": "yt-_YIAcXZg9Yk",
-      "title": "Remote Agents in Google Antigravity",
-      "source": "youtube",
-      "creator": "Google Antigravity",
-      "topics": [
-        "Antigravity"
-      ],
-      "url": "https://www.youtube.com/watch?v=_YIAcXZg9Yk",
-      "published_at": "2026-11-05",
-      "duration_seconds": 60,
-      "description": "We want Antigravity to be working for you all the time. We’ve been rolling out remote agents this week. Your tasks run in independent cloud virtual machines. Fire off a task, step…"
-    },
-    {
       "id": "yt-oBaT-wo9RTY",
       "title": "Google Antigravity Explained for Normal People (Full Tutorial)",
       "source": "youtube",
@@ -222,6 +938,19 @@
       "published_at": "2026-11-05",
       "duration_seconds": 1377,
       "description": "Learn how to use Google Antigravity to build apps, games, images, and motion graphics without coding experience. I'll walk you through the setup, project folders, model choices…"
+    },
+    {
+      "id": "yt-_YIAcXZg9Yk",
+      "title": "Remote Agents in Google Antigravity",
+      "source": "youtube",
+      "creator": "Google Antigravity",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=_YIAcXZg9Yk",
+      "published_at": "2026-11-05",
+      "duration_seconds": 60,
+      "description": "We want Antigravity to be working for you all the time. We’ve been rolling out remote agents this week. Your tasks run in independent cloud virtual machines. Fire off a task, step…"
     },
     {
       "id": "web-f89692416bd5deec",
@@ -302,19 +1031,6 @@
       "description": "A guide to what the Hermes Mobile beta does and how to get access."
     },
     {
-      "id": "yt-UO2mTQMlB-8",
-      "title": "New Updates in Google Antigravity | Episode 9",
-      "source": "youtube",
-      "creator": "Google Antigravity",
-      "topics": [
-        "Antigravity"
-      ],
-      "url": "https://www.youtube.com/watch?v=UO2mTQMlB-8",
-      "published_at": "2026-11-02",
-      "duration_seconds": 289,
-      "description": "Google Antigravity is an agent-first software development platform designed to help developers build, orchestrate, and monitor AI agents. It connects AI agents directly to code…"
-    },
-    {
       "id": "yt-ez7UvfDCIJ0",
       "title": "Hermes Agent: Build One AI Agent, Sell It to Every Client ($8/mo Each)",
       "source": "youtube",
@@ -326,6 +1042,19 @@
       "published_at": "2026-11-02",
       "duration_seconds": 732,
       "description": "Learn how to build a vertical AI agent with Hermes Agent once, then deploy it to client after client, each in its own isolated Upstash Box. In this step-by-step tutorial, I build…"
+    },
+    {
+      "id": "yt-UO2mTQMlB-8",
+      "title": "New Updates in Google Antigravity | Episode 9",
+      "source": "youtube",
+      "creator": "Google Antigravity",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=UO2mTQMlB-8",
+      "published_at": "2026-11-02",
+      "duration_seconds": 289,
+      "description": "Google Antigravity is an agent-first software development platform designed to help developers build, orchestrate, and monitor AI agents. It connects AI agents directly to code…"
     },
     {
       "id": "yt-gcQCedWUHkE",
@@ -354,19 +1083,6 @@
       "description": "The Hermes Mobile beta for iOS and Android: a phone client for your own gateway to approve tools and manage routines."
     },
     {
-      "id": "yt-f2MKsvXcOG4",
-      "title": "Google Antigravity Livestream: Building automations",
-      "source": "youtube",
-      "creator": "Google Antigravity",
-      "topics": [
-        "Antigravity"
-      ],
-      "url": "https://www.youtube.com/watch?v=f2MKsvXcOG4",
-      "published_at": "2026-10-28",
-      "duration_seconds": 2714,
-      "description": "New updates, tips, and Q&A Google Antigravity is an agent-first software development platform designed to help developers build, orchestrate, and monitor AI agents. It connects AI…"
-    },
-    {
       "id": "yt-q5RagIqBtjc",
       "title": "Master Hermes Agent in 20 Minutes (Beginner Tutorial)",
       "source": "youtube",
@@ -378,6 +1094,19 @@
       "published_at": "2026-10-28",
       "duration_seconds": 1276,
       "description": "By the end of this video, your own AI agent will run 24/7, check what you care about, and text you when something changes. This Hermes Agent tutorial for beginners gets you there…"
+    },
+    {
+      "id": "yt-f2MKsvXcOG4",
+      "title": "Google Antigravity Livestream: Building automations",
+      "source": "youtube",
+      "creator": "Google Antigravity",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://www.youtube.com/watch?v=f2MKsvXcOG4",
+      "published_at": "2026-10-28",
+      "duration_seconds": 2714,
+      "description": "New updates, tips, and Q&A Google Antigravity is an agent-first software development platform designed to help developers build, orchestrate, and monitor AI agents. It connects AI…"
     },
     {
       "id": "yt-S8fc9na4pA8",
@@ -484,19 +1213,6 @@
       "description": "Nous Research is launching Hermes for Businesses after a Series B round, Microsoft Research has released Agent Lightning version one, and Atlassian and OpenAI are expanding Rovo’s…"
     },
     {
-      "id": "web-111136a5fa926271",
-      "title": "Nous Research raises $90M to take its open-source Hermes agent into business",
-      "source": "website",
-      "creator": "RuntimeWire",
-      "topics": [
-        "Hermes"
-      ],
-      "url": "https://runtimewire.com/article/nous-research-90m-series-b-hermes-agent",
-      "published_at": "2026-10-07",
-      "duration_seconds": null,
-      "description": "Funding news and what it means for the Hermes Agent roadmap."
-    },
-    {
       "id": "web-a0888c9cd00b9166",
       "title": "Google prepares Antigravity for Gemini 4 Argon and Concierge",
       "source": "website",
@@ -508,6 +1224,19 @@
       "published_at": "2026-10-07",
       "duration_seconds": null,
       "description": "Early signs in the app of upcoming model and subscription changes."
+    },
+    {
+      "id": "web-111136a5fa926271",
+      "title": "Nous Research raises $90M to take its open-source Hermes agent into business",
+      "source": "website",
+      "creator": "RuntimeWire",
+      "topics": [
+        "Hermes"
+      ],
+      "url": "https://runtimewire.com/article/nous-research-90m-series-b-hermes-agent",
+      "published_at": "2026-10-07",
+      "duration_seconds": null,
+      "description": "Funding news and what it means for the Hermes Agent roadmap."
     },
     {
       "id": "yt-4rwvcOu1JxE",
@@ -588,19 +1317,6 @@
       "description": "In this episode of the podcast, we explore how Google Antigravity is reshaping enterprise AI development by accelerating software engineering workflows, enabling seamless…"
     },
     {
-      "id": "pod-281c7bb7219669db",
-      "title": "Google Antigravity Mastery Series - Subconcept 5.1: The Antigravity Python SDK (google.antigravity)",
-      "source": "podcast",
-      "creator": "AI Intuition",
-      "topics": [
-        "Antigravity"
-      ],
-      "url": "https://podcasts.apple.com/us/podcast/google-antigravity-mastery-series-subconcept-5-1-the/id1828126554?i=1000786341410",
-      "published_at": "2026-08-27",
-      "duration_seconds": 2031,
-      "description": "Scripting autonomous behavior programmatically, defining Pydantic schemas for structured JSON output, and running sandboxed custom execution blocks."
-    },
-    {
       "id": "pod-c03558d3839c7100",
       "title": "Google Antigravity Mastery Series - Subconcept 2.1: The OPAV (Observe-Plan-Act-Verify) Loop",
       "source": "podcast",
@@ -612,6 +1328,19 @@
       "published_at": "2026-08-27",
       "duration_seconds": 1311,
       "description": "Understanding the internal step-by-step state machine of how the CLI processes a command from start to finish."
+    },
+    {
+      "id": "pod-281c7bb7219669db",
+      "title": "Google Antigravity Mastery Series - Subconcept 5.1: The Antigravity Python SDK (google.antigravity)",
+      "source": "podcast",
+      "creator": "AI Intuition",
+      "topics": [
+        "Antigravity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/google-antigravity-mastery-series-subconcept-5-1-the/id1828126554?i=1000786341410",
+      "published_at": "2026-08-27",
+      "duration_seconds": 2031,
+      "description": "Scripting autonomous behavior programmatically, defining Pydantic schemas for structured JSON output, and running sandboxed custom execution blocks."
     },
     {
       "id": "yt-1CLc-VeEivk",
